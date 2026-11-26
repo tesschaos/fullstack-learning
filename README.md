@@ -9,3 +9,7 @@ My journey to becoming a Fullstack Developer.
 - Learn Node.js
 - Work with PostgreSQL
 - Build real-world projects
+
+## About me
+I am learning Fullstack Development
+My goal is to become a professional developer
